@@ -1,0 +1,8 @@
+# Netlify publica solo la carpeta del sitio web (el ERP no se publica)
+[build]
+  publish = "sitio-web"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
