@@ -2,10 +2,10 @@
 
 Página web pública de Banquetes Danny's (un solo archivo `index.html` + carpeta `img/`).
 
-## Antes de publicar
+## Datos del negocio (ya llenos; para cambiarlos)
 1. Abre `index.html` y busca `const CONFIG` (al final). Cambia:
    - `whatsapp`: número con código de país, sin espacios ni "+" (ej. `50255551234`)
-   - `telefono`, `direccion`, `horario`, `facebook`, `instagram`, `tiktok`
+   - `telefono`, `direccion`, `horario` (vacío = no se muestra), `facebook`, `instagram`, `tiktok`
 2. Fotos: guárdalas en `img/galeria/` y agrégalas a `fotos` en `CONFIG`, por ejemplo
    `{ src: "img/galeria/boda1.jpg", texto: "Montaje de boda" }`.
    La sección Galería (y su enlace en el menú) aparece sola cuando hay al menos una foto.
